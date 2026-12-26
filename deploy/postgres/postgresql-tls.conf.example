@@ -1,0 +1,9 @@
+# Example only. Do not install this onto a server from this repository.
+# Replace the certificate paths with files owned by the database user and not world-writable.
+
+listen_addresses = '127.0.0.1'
+ssl = on
+ssl_cert_file = '/etc/pairclerk/tls/server.crt'
+ssl_key_file = '/etc/pairclerk/tls/server.key'
+ssl_min_protocol_version = 'TLSv1.3'
+password_encryption = 'scram-sha-256'

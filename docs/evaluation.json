@@ -1,0 +1,307 @@
+{
+  "algorithm_version": "pairclerk-fellegi-sunter-0.2",
+  "automatic_linking_enabled": false,
+  "automatic_merges_executed": 0,
+  "em": {
+    "iterations": 150,
+    "labeled": 1554,
+    "matching_fraction_last_em": 0.1801801802,
+    "note": "EM on synthetic examples; raw score is log-odds, not calibrated match probability.",
+    "pairs": 1554,
+    "smoothing": 0.25
+  },
+  "evaluation": {
+    "blocking_failures": [],
+    "counts": {
+      "automatic_merge_links": 0,
+      "automatic_merges_executed": 0,
+      "blocking_failures": 0,
+      "candidate_pairs_total": 1034,
+      "evaluated_labeled_pairs_including_non_blocked": 774,
+      "false_link_and_review_candidates": 38,
+      "false_link_candidates_if_enabled": 0,
+      "false_merges_executed": 0,
+      "false_review_candidates": 38,
+      "false_splits": 0,
+      "gold_false_pairs": 634,
+      "gold_true_pairs": 140,
+      "labeled_candidate_pairs": 485,
+      "link_candidates_not_linked": 0,
+      "records": 400,
+      "review_candidates": 178,
+      "true_link_and_review_candidates": 140
+    },
+    "metrics": {
+      "blocking_precision": 0.22997416020671835,
+      "blocking_recall": 1.0,
+      "blocking_recall_by_pass": {
+        "pass1_protected_id": 0.0,
+        "pass2_family_key_birth": 0.4714285714285714,
+        "pass3_address": 0.8928571428571429,
+        "pass4_unit_address_city": 0.8928571428571429,
+        "pass5_name_token_hypothesis": 0.40714285714285714
+      },
+      "false_merge_rate_executed": 0.0,
+      "false_split_rate": 0.0,
+      "precision_link_and_review": 0.7865168539325843,
+      "recall_link_and_review": 1.0,
+      "review_rate_per_record": 0.445
+    },
+    "subgroup": {
+      "other_household_distinct": {
+        "false_distinct_pairs": 490,
+        "false_link_review_candidates": 0
+      },
+      "twin_distinct": {
+        "false_distinct_pairs": 144,
+        "false_link_review_candidates": 38
+      }
+    },
+    "threshold_sweep_on_same_held_out_set": [
+      {
+        "false_link_and_review_candidates": 362,
+        "hypothetical_precision_link_and_review": 0.2788844621513944,
+        "hypothetical_recall_link_and_review": 1.0,
+        "link_candidate_link_threshold": -5,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 353,
+        "hypothetical_precision_link_and_review": 0.2839756592292089,
+        "hypothetical_recall_link_and_review": 1.0,
+        "link_candidate_link_threshold": -4,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 350,
+        "hypothetical_precision_link_and_review": 0.2857142857142857,
+        "hypothetical_recall_link_and_review": 1.0,
+        "link_candidate_link_threshold": -3,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 350,
+        "hypothetical_precision_link_and_review": 0.2857142857142857,
+        "hypothetical_recall_link_and_review": 1.0,
+        "link_candidate_link_threshold": -2,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 103,
+        "hypothetical_precision_link_and_review": 0.5761316872427984,
+        "hypothetical_recall_link_and_review": 1.0,
+        "link_candidate_link_threshold": -1,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 38,
+        "hypothetical_precision_link_and_review": 0.7865168539325843,
+        "hypothetical_recall_link_and_review": 1.0,
+        "link_candidate_link_threshold": 0,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 0,
+        "hypothetical_precision_link_and_review": 1.0,
+        "hypothetical_recall_link_and_review": 0.8642857142857143,
+        "link_candidate_link_threshold": 1,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 0,
+        "hypothetical_precision_link_and_review": 1.0,
+        "hypothetical_recall_link_and_review": 0.8642857142857143,
+        "link_candidate_link_threshold": 2,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 0,
+        "hypothetical_precision_link_and_review": 1.0,
+        "hypothetical_recall_link_and_review": 0.8142857142857143,
+        "link_candidate_link_threshold": 3,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 0,
+        "hypothetical_precision_link_and_review": 1.0,
+        "hypothetical_recall_link_and_review": 0.7642857142857142,
+        "link_candidate_link_threshold": 4,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 0,
+        "hypothetical_precision_link_and_review": 1.0,
+        "hypothetical_recall_link_and_review": 0.6571428571428571,
+        "link_candidate_link_threshold": 5,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 0,
+        "hypothetical_precision_link_and_review": 1.0,
+        "hypothetical_recall_link_and_review": 0.4642857142857143,
+        "link_candidate_link_threshold": 6,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 0,
+        "hypothetical_precision_link_and_review": null,
+        "hypothetical_recall_link_and_review": 0.0,
+        "link_candidate_link_threshold": 7,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 0,
+        "hypothetical_precision_link_and_review": null,
+        "hypothetical_recall_link_and_review": 0.0,
+        "link_candidate_link_threshold": 8,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 0,
+        "hypothetical_precision_link_and_review": null,
+        "hypothetical_recall_link_and_review": 0.0,
+        "link_candidate_link_threshold": 9,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 0,
+        "hypothetical_precision_link_and_review": null,
+        "hypothetical_recall_link_and_review": 0.0,
+        "link_candidate_link_threshold": 10,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 0,
+        "hypothetical_precision_link_and_review": null,
+        "hypothetical_recall_link_and_review": 0.0,
+        "link_candidate_link_threshold": 11,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 0,
+        "hypothetical_precision_link_and_review": null,
+        "hypothetical_recall_link_and_review": 0.0,
+        "link_candidate_link_threshold": 12,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 0,
+        "hypothetical_precision_link_and_review": null,
+        "hypothetical_recall_link_and_review": 0.0,
+        "link_candidate_link_threshold": 13,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 0,
+        "hypothetical_precision_link_and_review": null,
+        "hypothetical_recall_link_and_review": 0.0,
+        "link_candidate_link_threshold": 14,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      },
+      {
+        "false_link_and_review_candidates": 0,
+        "hypothetical_precision_link_and_review": null,
+        "hypothetical_recall_link_and_review": 0.0,
+        "link_candidate_link_threshold": 15,
+        "note": "Not enabled automatic linking; this sweep explores review/link candidate thresholds only.",
+        "review_threshold": 0.0
+      }
+    ]
+  },
+  "evaluation_households": 120,
+  "evaluation_seed": 842021,
+  "limitations": [
+    "Manufactured records with designed cases; not clinical validation or a representative prevalence estimate.",
+    "All evaluation inputs are generated synthetic records; no legacy fixtures are included.",
+    "Twin false-candidate burden requires substantially more labels and stronger controls before any automatic linking.",
+    "Address blocks include the house number. Oversized blocks are partitioned by birth month and given name; subsets that remain over the cap are pending review and are not counted as retrieved.",
+    "Weak evidence eligibility is an experimental safeguard, not a calibrated guarantee for unknown populations; no weak-only result can be a link candidate.",
+    "Manual review remains necessary; raw scores are not calibrated clinical probabilities.",
+    "This is an independent Fellegi-Sunter-style engine, not a reconstruction of Matchware."
+  ],
+  "link_threshold_raw_log_odds": 9.0,
+  "name_shape_stratification_seed_123": {
+    "blocking_failures": [
+      {
+        "candidate_cap": 25,
+        "coverage": "partial",
+        "pair_limit": 50,
+        "pairs_emitted_from_bounded_subsets": 72,
+        "pass": "pass5_name_token_hypothesis",
+        "pending_review_external_ids": [],
+        "people_in_emitted_subsets": 48,
+        "people_not_paired_by_this_block": 12,
+        "people_pending_review": 0,
+        "reason": "oversized_block_partitioned",
+        "records_in_block": 60,
+        "unbounded_pairs_emitted": false
+      }
+    ],
+    "candidate_pairs": 3570,
+    "false_merges_executed": 0,
+    "records": 192,
+    "strata": {
+      "alias_history": {
+        "candidate": 12,
+        "false_candidates": 0,
+        "missing": 0,
+        "truth": 12
+      },
+      "distinct_shared_token_control": {
+        "candidate": 12,
+        "false_candidates": 12,
+        "missing": 0,
+        "truth": 0
+      },
+      "order_hypothesis": {
+        "candidate": 12,
+        "false_candidates": 0,
+        "missing": 0,
+        "truth": 12
+      },
+      "token_boundary_hypothesis": {
+        "candidate": 12,
+        "false_candidates": 0,
+        "missing": 0,
+        "truth": 12
+      },
+      "unicode_forms": {
+        "candidate": 12,
+        "false_candidates": 0,
+        "missing": 0,
+        "truth": 12
+      },
+      "unrelated_name_control": {
+        "candidate": 12,
+        "false_candidates": 12,
+        "missing": 0,
+        "truth": 0
+      }
+    },
+    "truth": "generated, known synthetic labels only"
+  },
+  "review_threshold_raw_log_odds": 0.0,
+  "synthetic_only": true,
+  "train_households": 240,
+  "train_seed": 71234
+}

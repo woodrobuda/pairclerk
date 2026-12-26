@@ -1,0 +1,6 @@
+# Copyright 2026 Roy Woods
+# chrono is unmaintained (RUSTSEC-2026-0543) and has no fixed upgrade.
+# sqlx still requires it. The matcher does not use chrono for security decisions.
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0543"
+reason = "chrono is unmaintained with no fixed upgrade; retained only as a sqlx date dependency"

@@ -1,0 +1,3 @@
+tests/fixtures/
+requirements.lock
+uv.lock

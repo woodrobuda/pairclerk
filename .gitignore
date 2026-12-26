@@ -1,0 +1,21 @@
+.venv/
+rust/target/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+.env
+*.db
+postgreSQL/
+eval-output/
+tests/tls-ephemeral/
+
+# CI reproducibility writes the tracked baseline itself.
+!docs/evaluation.json
+!docs/EVALUATION.md

@@ -1,0 +1,8 @@
+# Example only. Non-TLS TCP is rejected. TLS clients still need a password or other server auth.
+# This file does not alter a running database.
+
+local all all reject
+hostnossl all all 0.0.0.0/0 reject
+hostnossl all all ::/0 reject
+hostssl all all 0.0.0.0/0 scram-sha-256
+hostssl all all ::/0 scram-sha-256

@@ -1,0 +1,148 @@
+{
+  "automatic_linking": false,
+  "bomFormat": "observed-metadata",
+  "candidate_version": "private-source-0.2-exposure-scope",
+  "components": [
+    {
+      "bundled_in_candidate": false,
+      "evidence_status": "installed-metadata-observed-not-reviewed",
+      "name": "mcp",
+      "native": false,
+      "observed_license": "MIT",
+      "scope": "optional-extra-ai",
+      "transitive": "see docs/DEPENDENCY_LICENSES.md (MIT, BSD-3-Clause, Apache-2.0 observed)",
+      "version": "2.3.0"
+    },
+    {
+      "bundled_in_candidate": false,
+      "evidence_status": "installed-metadata-observed-not-reviewed",
+      "name": "sqlalchemy",
+      "native": false,
+      "observed_license": "MIT",
+      "scope": "declared-runtime",
+      "version": "2.1.8"
+    },
+    {
+      "bundled_in_candidate": false,
+      "evidence_status": "installed-metadata-observed-not-reviewed",
+      "name": "psycopg",
+      "native": false,
+      "observed_license": "LGPL-3.0-only",
+      "redistribution": "not-bundled; own-code-publication-is-separate; shipping-this-library-needs-its-own-obligations",
+      "scope": "declared-runtime",
+      "version": "3.3.8"
+    },
+    {
+      "bundled_in_candidate": false,
+      "evidence_status": "installed-metadata-observed-not-reviewed",
+      "name": "psycopg-binary",
+      "native": true,
+      "observed_license": "LGPL-3.0-only",
+      "redistribution": "not-bundled; optional-speed-extra; binary-redistribution-is-separate-from-own-code",
+      "scope": "declared-runtime-native-extra",
+      "version": "3.3.8"
+    },
+    {
+      "bundled_in_candidate": false,
+      "evidence_status": "installed-metadata-observed-not-reviewed",
+      "name": "pydantic",
+      "native": false,
+      "observed_license": "MIT",
+      "scope": "declared-runtime",
+      "version": "2.14.3"
+    },
+    {
+      "bundled_in_candidate": false,
+      "evidence_status": "installed-metadata-observed-not-reviewed",
+      "name": "pydantic-core",
+      "native": true,
+      "observed_license": "MIT",
+      "scope": "transitive-runtime-native",
+      "version": "2.50.4"
+    },
+    {
+      "bundled_in_candidate": false,
+      "evidence_status": "installed-metadata-observed-not-reviewed",
+      "name": "annotated-types",
+      "native": false,
+      "observed_license": "MIT",
+      "scope": "transitive-runtime",
+      "version": "0.8.0"
+    },
+    {
+      "bundled_in_candidate": false,
+      "evidence_status": "installed-metadata-observed-not-reviewed",
+      "name": "typing-extensions",
+      "native": false,
+      "observed_license": "PSF-2.0",
+      "scope": "transitive-runtime",
+      "version": "4.16.0"
+    },
+    {
+      "bundled_in_candidate": false,
+      "evidence_status": "installed-metadata-observed-not-reviewed",
+      "name": "typing-inspection",
+      "native": false,
+      "observed_license": "MIT",
+      "scope": "transitive-runtime",
+      "version": "0.4.5"
+    },
+    {
+      "bundled_in_candidate": false,
+      "evidence_status": "installed-metadata-observed-not-reviewed",
+      "name": "cffi",
+      "native": true,
+      "observed_license": "MIT-0",
+      "scope": "transitive-runtime-native",
+      "version": "2.1.1"
+    },
+    {
+      "bundled_in_candidate": false,
+      "evidence_status": "installed-metadata-observed-not-reviewed",
+      "name": "pycparser",
+      "native": false,
+      "observed_license": "BSD-3-Clause",
+      "scope": "transitive-runtime",
+      "version": "3.12"
+    },
+    {
+      "bundled_in_candidate": false,
+      "evidence_status": "installed-metadata-observed-not-reviewed",
+      "name": "cryptography",
+      "native": true,
+      "observed_license": "Apache-2.0 OR BSD-3-Clause",
+      "scope": "declared-runtime-native",
+      "version": "50.0.2"
+    },
+    {
+      "bundled_in_candidate": false,
+      "evidence_status": "absence-observed-not-a-universal-claim",
+      "name": "greenlet",
+      "native": true,
+      "observed_license": null,
+      "scope": "not-installed-and-not-required-on-the-observed-platform",
+      "version": null
+    },
+    {
+      "bundled_in_candidate": false,
+      "evidence_status": "installed-metadata-observed-not-reviewed",
+      "name": "hatchling",
+      "native": false,
+      "observed_license": "MIT",
+      "scope": "build-tool-not-runtime",
+      "version": "1.33.0"
+    },
+    {
+      "bundled_in_candidate": false,
+      "evidence_status": "installed-metadata-observed-not-reviewed",
+      "name": "build",
+      "native": false,
+      "observed_license": "MIT",
+      "scope": "build-tool-not-runtime",
+      "version": "1.6.1"
+    }
+  ],
+  "legal_approval": false,
+  "license_compatibility_reviewed": false,
+  "statement": "Versions and license expressions were read from installed package metadata or recorded as absent. This is not an SPDX approval and not a compatibility opinion. psycopg and psycopg-binary remain LGPL-3.0-only and are not bundled."
+}

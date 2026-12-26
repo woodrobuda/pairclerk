@@ -1,0 +1,54 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pairclerk"
+version = "0.1.0"
+description = "Independent Fellegi-Sunter-style record-linkage engine; non-clinical, synthetic data only."
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = []
+dependencies = [
+  "sqlalchemy>=2.0,<3",
+  "psycopg[binary]>=3.2,<4",
+  "pydantic>=2.12,<3",
+  "cryptography>=50.0.2,<52",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.4,<10", "build>=1.2,<2"]
+# Optional read-only AI access layer (pairclerk.ai): MCP server + local-model web chat.
+# See docs/AI_ACCESS.md. Off by default; the matcher itself never calls a model.
+ai = ["mcp>=2.3,<3"]
+
+[project.scripts]
+pairclerk = "pairclerk.cli:main"
+pairclerk-ai = "pairclerk.ai.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pairclerk"]
+
+[tool.hatch.build.targets.sdist]
+only-include = [
+  "src/pairclerk",
+  "README.md",
+  "docs/DEPENDENCY_LICENSES.md",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "S", "UP", "SIM", "RUF"]
+ignore = ["S311", "B008", "B904"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S106", "S603", "PT011"]
+# Shared verbatim with the other web UIs; its noqa markers target rules this repo does not enable.
+"src/pairclerk/webui.py" = ["RUF100"]
