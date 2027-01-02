@@ -2,7 +2,7 @@
 
 This note maps the weak-identifier research goals onto this independent matcher. It is an implementation record, not a release approval, a calibration, or evidence of clinical accuracy. Author-written tests are regression checks only.
 
-The matcher is not the legacy identity-broker scorer. No legacy scorer source was copied or imported. Fellegi–Sunter log weights already in this tree were kept for fields whose comparison level did not need to change.
+The matcher is not another identity-matching scorer. No legacy scorer source was copied or imported. Fellegi–Sunter log weights already in this tree were kept for fields whose comparison level did not need to change.
 
 Automatic linking stays off. Nothing here selects an operating threshold, qualifies the held-out labels, or chooses a license.
 

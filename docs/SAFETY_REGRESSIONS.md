@@ -1,6 +1,6 @@
 # Safety regression requirements
 
-These requirements came from lessons about another identity-broker scorer. No source code from that scorer was read, copied, or imported. All tests here are independently written against this experiment.
+These requirements came from lessons about another identity-matching scorer. No source code from that scorer was read, copied, or imported. All tests here are independently written against this experiment.
 
 | Requirement | Independent handling and regression coverage |
 |---|---|
